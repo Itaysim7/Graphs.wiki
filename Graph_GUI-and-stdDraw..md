@@ -1,4 +1,4 @@
-the classes and draw the graph and his algorithms.
+the classes that draw the graph and his algorithms.
 the stdDraw is a familiar class in java that we are not made but we add some function and changes match it to our project.
 
 # Graph_GUI
