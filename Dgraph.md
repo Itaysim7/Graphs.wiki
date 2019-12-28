@@ -4,7 +4,7 @@ represents the graph.
 HashMap<Integer,node_data> vertices 
 represents the vertices.
 HashMap<Integer, HashMap<Integer,edge_data> > edges; 
-integer is the vertices and the arraylist save his edge
+the outer Integer represents the source and the inner represent the destination.
 int count:
 represents the number of edges.
 int mc:
