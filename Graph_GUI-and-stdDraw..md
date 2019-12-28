@@ -5,9 +5,9 @@ the stdDraw is a familiar class in java that we are not made but we add some fun
 
 ## functions
 ### Graph_GUI( graph gr):
-a builder. gets a graph, init the gr and ga variables.
-look for min and max x and y of the vertex and init the scale of the window and the porporY.
-set the graph on the stdDraw and paint the graph .
+a builder.
+look for min and max x and y of the vertex and init the scale of the window.
+set the graph on the stdDraw and paint the graph.
 ### main(String[] args):
 main function to see an example of the use of this class
 
