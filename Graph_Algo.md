@@ -1,4 +1,4 @@
-represent some algorithms that can be done on the graph.
+represents some algorithms that can be done on the graph.
 
 ### variables:
 graph g:
@@ -14,7 +14,8 @@ save this graph to a java stream file.
 ### isConnected()
 returns true if there is a path for every vertex to every vertex.
 ### shortestPathDist(int src, int dest):
-gets the source and destination and returns the weight of the shortest path between this source and destination
+gets the source and destination and returns the weight of the shortest path between this source and destination.
+if there isn't a path the function returns infinity.
 ### shortestPath(int src, int dest):
 gets the source and destination and returns the shortest path between this source and destination - as an ordered List of nodes.
 ### TSP(List<Integer> targets):
