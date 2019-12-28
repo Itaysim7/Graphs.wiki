@@ -1,7 +1,7 @@
 represents a vertex in the graph.
 
 ### variables:
-int nextID:
+int nextID: /n
 represents the node id
 Point3D location:
 represents the location for the draw. 
