@@ -17,4 +17,4 @@ represent the node color for the algorithm.
 1-means grey.
 2-means black.
 
-### function: get and set for every variable
+### function: builder, empty builder and get and set for every variable.
