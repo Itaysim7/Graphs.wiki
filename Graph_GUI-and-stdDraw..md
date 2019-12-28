@@ -15,7 +15,7 @@ main function to see an example of the use of this class
 ***
 
 
-#the changes in stdDraw
+# the changes in stdDraw
 ## the variables we add:
 graph g,
 Graph_Algo ga,
