@@ -18,7 +18,7 @@ gets the key and returns the node.
 gets the source and destination of the edge and returns the edge.
 ### connect(int src, int dest, double w)
 gets the source, destination and weight of the edge and create new edge.
-if this edge already exist the function delete it and create a new edge.
+if this edge already exists the function deletes it and create a new edge.
 ### getV():
 returns all the vertices.
 ### getE(int node_id):
@@ -28,8 +28,8 @@ gets the key of the node, and delete and returns this node.
 ### removeEdge(int src, int dest):
 gets the source and destination of the edge, and delete and returns this edge.
 ### nodeSize():
-returns the how many nodes there are.
+returns how many nodes there are.
 ### edgeSize():
-returns the how many edges there are.
+returns how many edges there are.
 ### getMC():
 returns how many changes has been done.
