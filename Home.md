@@ -1,1 +1,2 @@
-Welcome to the graphs wiki!  This repository represents a graph some algorithms that can be done on it, and a GUI class that can draws the graph and its algorithms.  
+Welcome to the graphs wiki!  This repository represents a graph.
+The graph has vertices and edges. The graph has algorithms that can test : if the graph is connected, the shortest path between vertices,TSP etc.The graph and his algorithms can be seen in a GUI.
