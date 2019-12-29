@@ -1,5 +1,6 @@
 the classes that draw the graph and his algorithms.
 the stdDraw is a familiar class in java that we are not made but we add some function and changes match it to our project.
+to see the algorithms you need to enter the suitable window.
 
 # Graph_GUI
 
@@ -50,6 +51,15 @@ depends of what window are we at.
 if we in the " shortestPathDist " window, find if the clicks are in a vertex and if they are it save to clicks on srcForShortestPathDist and destForShortestPathDist variables and send to the paintShortestPathDist function.
 if we in the " TSP " window,find if the clicks are in a vertex and if they are it save to clicks on targetsForTSP variables and send to the paintTSP function.
 
+
+example for graph
+![1](https://user-images.githubusercontent.com/46937549/71560210-6efc8200-2a6f-11ea-95d1-c151f788c30a.jpg)
+example for is connected window
+![2](https://user-images.githubusercontent.com/46937549/71560215-7b80da80-2a6f-11ea-9de6-5e98e18c729f.jpg)
+example for shortest path window
+![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
+example for TSP window
+![Untitled-2](https://user-images.githubusercontent.com/46937549/71560227-c7cc1a80-2a6f-11ea-97b2-25497a8e0277.jpg)
 
 
 
