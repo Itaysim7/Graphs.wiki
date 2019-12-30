@@ -1,4 +1,5 @@
-represents the graph.
+This class represent a directional weighted graph.
+The graph has vertices and edges,each vertex has its own unique key
 
 ### variables:
 HashMap<Integer,node_data> vertices 
