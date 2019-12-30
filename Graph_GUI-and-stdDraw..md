@@ -1,20 +1,17 @@
-the classes that draw the graph and his algorithms.
-the stdDraw is a familiar class in java that we are not made but we add some function and changes match it to our project.
-to see the algorithms you need to enter the suitable window.
+The class Graph_GUI draw the graph and his algorithms by stdDraw library.
+the stdDraw is a familiar library in java that we have edited some changes and added some function.
+The class receives a graph and opens a graphical window and draw inside the window the vertices and the edges in the graph. you can also test the algorithms with this graphical window נy clicking on the type of algorithm you want to execute.  
 
 # Graph_GUI
 
 ## functions
 ### Graph_GUI( graph gr):
-a builder.
+a constructor.
 look for min and max x and y of the vertex and init the scale of the window.
 set the graph on the stdDraw and paint the graph.
 ### main(String[] args):
 main function to see an example of the use of this class
-
-
 ***
-
 
 # the changes in stdDraw
 ## the variables we add:
@@ -57,8 +54,10 @@ example for graph
 example for is connected window
 ![2](https://user-images.githubusercontent.com/46937549/71560215-7b80da80-2a6f-11ea-9de6-5e98e18c729f.jpg)
 example for shortest path window
+To check the shortest path you should clicking on it and choose the vertices that you want.
 ![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
 example for TSP window
+To check the TSP you should clicking on it and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the tsp for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
 ![Untitled-2](https://user-images.githubusercontent.com/46937549/71560227-c7cc1a80-2a6f-11ea-97b2-25497a8e0277.jpg)
 
 
