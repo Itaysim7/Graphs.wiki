@@ -7,11 +7,24 @@ The class receives a graph and opens a graphical window and draw inside the wind
 ## functions
 ### Graph_GUI( graph gr):
 a constructor.
-look for min and max x and y of the vertex and init the scale of the window.
+The function find the location of the min and max x and y from all the vertices and init the scale of the window.
 set the graph on the stdDraw and paint the graph.
 ### main(String[] args):
 main function to see an example of the use of this class
 ***
+
+
+example for graph
+![1](https://user-images.githubusercontent.com/46937549/71560210-6efc8200-2a6f-11ea-95d1-c151f788c30a.jpg)
+example for is connected window
+![2](https://user-images.githubusercontent.com/46937549/71560215-7b80da80-2a6f-11ea-9de6-5e98e18c729f.jpg)
+example for shortest path window
+To check the shortest path you should clicking on it and choose the vertices that you want.
+![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
+example for TSP window
+To check the TSP you should clicking on it and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the tsp for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
+![Untitled-2](https://user-images.githubusercontent.com/46937549/71560227-c7cc1a80-2a6f-11ea-97b2-25497a8e0277.jpg)
+
 
 # the changes in stdDraw
 ## the variables we add:
@@ -47,21 +60,6 @@ the " TSP " change the window to be " TSP " and draw the TSP by clicks on the ve
 depends of what window are we at.
 if we in the " shortestPathDist " window, find if the clicks are in a vertex and if they are it save to clicks on srcForShortestPathDist and destForShortestPathDist variables and send to the paintShortestPathDist function.
 if we in the " TSP " window,find if the clicks are in a vertex and if they are it save to clicks on targetsForTSP variables and send to the paintTSP function.
-
-
-example for graph
-![1](https://user-images.githubusercontent.com/46937549/71560210-6efc8200-2a6f-11ea-95d1-c151f788c30a.jpg)
-example for is connected window
-![2](https://user-images.githubusercontent.com/46937549/71560215-7b80da80-2a6f-11ea-9de6-5e98e18c729f.jpg)
-example for shortest path window
-To check the shortest path you should clicking on it and choose the vertices that you want.
-![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
-example for TSP window
-To check the TSP you should clicking on it and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the tsp for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
-![Untitled-2](https://user-images.githubusercontent.com/46937549/71560227-c7cc1a80-2a6f-11ea-97b2-25497a8e0277.jpg)
-
-
-
 
 
 
