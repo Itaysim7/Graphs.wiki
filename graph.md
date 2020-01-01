@@ -1,5 +1,6 @@
 This class represent a directional weighted graph.
 The graph has vertices and edges,each vertex has its own unique key,and each edge has source vertex and a destination vertex(the source and the dest verteices must be in the graph.
+The class of graph represent the interface and Dgraph implements graph.
 
 ### variables:
 HashMap<Integer,node_data> vertices 
@@ -12,7 +13,7 @@ int mc:
 represents the number of changes of the graph.
 
 ## functions:
-### an empty builders.
+### constructor.
 ### getNode(int key):
 gets the key of the vertex and returns the node,if the key is not represent a vertex return null. 
 this method run in O(1) time.
