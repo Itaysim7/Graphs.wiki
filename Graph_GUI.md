@@ -24,8 +24,9 @@ To check the shortest path on the graph between 2 vertices you should clicking o
 example for shortest path window:
 
 ![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
-example for TSP window
-To check the TSP you should clicking on it and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the tsp for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
+To check the TSP you should clicking on Algo->TSP and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the TSP for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
+example for TSP window:
+
 ![Untitled-2](https://user-images.githubusercontent.com/46937549/71560227-c7cc1a80-2a6f-11ea-97b2-25497a8e0277.jpg)
 
 
