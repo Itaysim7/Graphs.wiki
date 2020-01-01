@@ -14,12 +14,15 @@ main function to see an example of the use of this class
 ***
 
 
-example for graph
+example for graph:
+
 ![1](https://user-images.githubusercontent.com/46937549/71560210-6efc8200-2a6f-11ea-95d1-c151f788c30a.jpg)
-example for is connected window
+example for is connected window:
+
 ![2](https://user-images.githubusercontent.com/46937549/71560215-7b80da80-2a6f-11ea-9de6-5e98e18c729f.jpg)
 To check the shortest path on the graph between 2 vertices you should clicking on Algo->shortestpath and  than choose the  2 vertices that you want.
-example for shortest path window
+example for shortest path window:
+
 ![Untitled-5](https://user-images.githubusercontent.com/46937549/71560219-876c9c80-2a6f-11ea-874b-486076f93875.jpg)
 example for TSP window
 To check the TSP you should clicking on it and choose the vertices that you want,for example if you want to choose vertices 2,3,4 so the gui show you the tsp for 2,3 and after clicking on 4 the gui will show you the tsp for 2,3,4.
